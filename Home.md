@@ -1,5 +1,8 @@
 Hey!
 
-```Keitlin
+```PHP
+foreach(values as value){
+ echo value;
+}
 
 ```
